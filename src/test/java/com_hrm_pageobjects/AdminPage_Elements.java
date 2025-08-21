@@ -32,10 +32,12 @@ public class AdminPage_Elements {
 	WebElement search_button;
 	
 	
+	
 public AdminPage_Elements( WebDriver driver)
 {
 	this.driver=driver;
 	PageFactory.initElements(driver, this);
+	driver.manage().window().maximize();
 	
 }
 
